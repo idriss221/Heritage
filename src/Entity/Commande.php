@@ -1,4 +1,8 @@
 <?php
+
+namespace app\Entity;
+
+
 class Commande extends AbstractEntity 
 {
     private float $prix_final;

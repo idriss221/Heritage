@@ -1,4 +1,5 @@
 <?php
+namespace app\Entity;
 
 abstract class AbstractEntity 
 {
