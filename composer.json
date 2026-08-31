@@ -1,0 +1,20 @@
+{
+    "name": "dioufidriss/projet1",
+    "autoload": {
+        "psr-4": {
+            "App\\Core\\": "src/Core",
+            "App\\Models\\": "src/Repository",
+            "App\\Entity\\": "src/Entity",
+            "App\\Http\\": "src/Controllers",
+            "App\\Services\\": "src/Services"
+        }
+    },
+    "authors": [
+        {
+            "name": "idriss",
+            "email": "dioufidrissaa@gmail.com"
+        }
+    ],
+    "require": {}
+}
+
